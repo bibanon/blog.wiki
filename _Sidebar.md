@@ -5,6 +5,8 @@
 Blog
 -----
 
+* [[Sidebar]]
+
 ### News
 
 News about the latest acquisitions, projects, site shutdowns, and announcements.
@@ -13,9 +15,16 @@ News about the latest acquisitions, projects, site shutdowns, and announcements.
 
 Introducing some code projects.
 
+* [[BASC Archiver]]
+* [[BASC py4chan]]
+* [[BASC Chandler]]
+* [[chan.arc]]
+
 ### Projects
 
 Upcoming major archival projects.
+
+* [[BASLQC]] - A sister project devoted to archiving the modding dev scene.
 
 ### Story of the Week
 
