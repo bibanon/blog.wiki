@@ -11,6 +11,7 @@ Blog
 
 News about the latest acquisitions, projects, site shutdowns, and announcements.
 
+* [[Bibliotheca Anonoma Restructuring]]
 * [[Farewell to Moot]]
 
 ### Software
