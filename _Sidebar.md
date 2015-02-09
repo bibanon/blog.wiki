@@ -11,6 +11,8 @@ Blog
 
 News about the latest acquisitions, projects, site shutdowns, and announcements.
 
+* [[Farewell to Moot]]
+
 ### Software
 
 Introducing some code projects.
