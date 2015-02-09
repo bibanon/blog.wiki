@@ -1,32 +1,43 @@
-For over five years, the Bibliotheca Anonoma has been archiving internet folklife from Something Awful, 4chan, and 
+For over five years, the Bibliotheca Anonoma has been archiving internet folklife from various internet communities. But there's a lot of things that we could have done better. And the Github Gollum wiki has shown it's limitations over the years.
 
-Now that we're  it's time for us to significantly restructure the organization and grow out of our roots.
+And most of all, we haven't really interacted with the community as well as we should have. It's time for us to significantly restructure the organization, so that it will be able to work better.
+
+## The Team
+
+The Bibliotheca Anonoma has held a core team of three permanent members throughout it's existence: Antonizoon, Hagamablabla, and Amersel. 
+
+However, many, many users have come by and contributed content or worked with us, from Jkid (of the Yotsuba Society), to Sarafan of the late Wikichan, and Vyrd from `vryd.net`. Anyone is free to help out where you can, whenever it's convenient. 
+
+Though, one thing we've noticed is that making a Github account can be a major barrier to entry for prospective archivists. It can also be bewildering to get started. Thus, one major goal for the restructuring is to make it easier for users to connect, with a Blog and the BBS Textboard.
+
+We will also create guides on how to train yourself to become an Archivist, using our tools like the BASC-Archiver, or just plain Wget on a virtual machine or Raspberry Pi.
+
+### Subteams
+
+The Bibliotheca Anonoma has developed certain official task forces over it's lifetime:
+
+* Bibliotheca Anonoma **Scripting Commission** (BASC, formerly StoryCorps) - This team is responsible for developing the code that makes the Bibliotheca Anonoma tick, and helps us slurp down websites safely, easily, and effortlessly.
+  * Products include the websites, BASC-py4chan and the BASC-Archiver.
+  * Spearheaded by Antonizoon and Daniel Oaks.
+* Bibliotheca Anonoma **Software Liquidation Commission** (BASLQC) - A team focused on archiving and documenting the achievements of the consumer electronics modding community (Android, iPhone, TI-Inspire, IBM Wheelwriter/Model M, PSP, PS3, etc).
+  * Products include the BASLQC Wiki, the PSP Wikibook, the Coreboot/Libreboot Laptop Wikibooks, and the Android Development Codex.
+  * Spearheaded by Antonizoon and Amersel.
+
+We hope to add more teams as more users come by to help out in the future:
+
+* Bibliotheca Anonoma **Anthropology Commission** (BAAC) - A group of serious historians, applying modern historiography methods to internet history. JKid's research papers are a good model to follow: and publish in journals. Also works to reconstruct websites from the Internet Archive or Google Cache, in what can basically be known as 
+* Bibliotheca Anonoma **Internet Strategic Defense Initiative** (BAISDI) - Works with the Archive Team and Wikiteam to preserve existing websites or content that are important to the work of future internet historians (because some things just slip through the grasps of Internet Archive snapshots). 
+  * The product here would be The Anthology, which makes backups of the websites linked in question, and possibly even a private Fuuka Archiver (which won't be affected by hosting costs or traffic issues. Though the product will be made public in Internet Archive dumps, or segments ordered as CDs/DVDs/Blu-ray).
 
 ## The Situation
 
-The Bibliotheca Anonoma has been hosted on Github using the Git-based Gollum wiki engine. This was not an accident, or a temporary gig: We chose Github because it offered free hosting, built-in spam protection, and 
+The Bibliotheca Anonoma has been hosted on Github using the Git-based Gollum wiki engine. This was not an accident, or a temporary gig: We chose Github Gollum because it offered free hosting, built-in spam protection, and a Git-based Wiki for easy history seeking. It also supports both MediaWiki and Markdown syntax at the same time, which was critical for importing articles from the Insurgency and LURKMOAR Wikis (for some reason, there is no MediaWiki to Markdown converter!).
 
-### The Team
+Still, Gollum has it's limitations. For one, there is no extension system (at least it's not available on), so we can't do anything nice like templates. Also, it is extremely limited in the HTML tags it allows.
 
-The Bibliotheca Anonoma has held a core team of three members: Antonizoon, Hagamablabla, and Amersel. However, many, many users have come by and contributed content or worked with us, from Jkid (of the Yotsuba Society), to Sarafan of the late Wikichan, and Vyrd from `vryd.net`. 
+And the sidebar is growing way too long to fit all the things we need to showcase.
 
-Anyone is free to help out where you can, whenever it's convenient. Thus, one major goal for the restructuring is to make it easier for users to help out.
-
-## The Blog 
-
-The blog will be our primary announcement system for the latest events, projects, and acquisitions of the organization. Since it is essentially a news reporting system, it will probably become an important record of the things we did, and the things we saw on the internet in itself. 
-
-### The Twitter Account
-
-We'll be putting together a Twitter to announce the latest projects we're involved in, and the latest works we've collected.
-
-You can check it out at @BAnonoma. (@bibanon was already taken by a Japanese pop band, darn).
-
-### The YouTube Account
-
-The Bibliotheca Anonoma has a special YouTube account, where our videos are uploaded. The account also doubles as an aid to our archival efforts, where important videos are added to our playlists, and archived using youtube-dl for later.
-
-And most of all, users can just look through our videos, our playlists, and even our subscriptions to check out what's interesting. 
+But don't worry, we won't be ditching the current wiki or deleting it or anything, it will stay the same. We will just begin to build new infrastructure to complement or extend some of it's capabilities. Such as the following:
 
 ## The BBS Textboard
 
@@ -45,9 +56,51 @@ The structure of the board will be as follows:
 * **Submission Box** - Just dump a link you find interesting, and we'll check it out, or even add it to our collection. We'll be contributing links ourselves as well. This will probably also make a great place to find cool links. (viewtype: list with comment preview)
 * **Blog Comments** - Maybe we could somehow embed the textboard into the blog for quick and easy comments. (viewtype: list with comment preview)
 
-## The BASC Archival Engine
+## The Blog 
 
-We're putting together a quick and dirty Linux virtual machine (and an installation guide for people already using Linux, or those with a Raspberry Pi) that contains all the tools you need to archive sites on your own. 
+The blog will be our primary announcement system for the latest events, projects, and acquisitions of the organization. Since it is essentially a news reporting system, it will probably become an important record of the things we did, and the things we saw on the internet in itself. 
+
+### The Twitter Account
+
+We'll be putting together a Twitter to announce the latest projects we're involved in, and the latest works we've collected.
+
+You can check it out at @BAnonoma. (@bibanon was already taken by a Japanese pop band, darn).
+
+### The YouTube Account
+
+The Bibliotheca Anonoma has a special YouTube account, where our videos are uploaded. The account also doubles as an aid to our archival efforts, where important videos are added to our playlists, and archived using youtube-dl for later.
+
+And most of all, users can just look through our videos, our playlists, and even our subscriptions to check out what's interesting. 
+
+## The Workroom Wiki
+
+To allow anons to submit the latest stories to the Compendium, a special Workroom wiki will be built. Everyone, even the core team of the Bibliotheca Anonoma, will put together stories here so that anyone can add to it whenever they want. Project threads on the BBS can also be linked in to provide a discussion forum for contributors.
+
+We're still debating on whether we should use a Github Wiki for this one, or migrate it to Wikibooks. 
+
+## The Compendium
+
+The Compendium will store finalized content from the Bibliotheca Anonoma in a readable format and a categorized website database.
+
+Once a story stops running or an author disappears, their works will transferred from the Workroom Wiki and be put into The Compendium as finalized content for display.
+
+It will also have downloadable eBooks for easy reading, perhaps even uploaded to Project Gutenburg. We'll see.
+
+### The Anthology
+
+A subset of The Compendium is the Anthology, which is more of a database of interesting links from other fellow websites (such as the LPArchive, Danny Choo's blog posts, etc.)
+
+A few of these sites will have a custom website backup made to the Internet Archive, just in case they collapse in the future.
+
+## Archivist Training
+
+So you want to be an Internet Archivist? Unlike most forms of anthropology, you don't need to visit faraway places or spend awful amounts of money to archive websites. Your computer is everything you need. 
+
+Though you also need one more thing. You need training, on how to get your computer to slurp down sites, and where to upload them. We'll be putting together guides on how to do this, and wikiteam-style scripts to do so.
+
+### BASC Epimelitria
+
+The **BASC Epimelitria** will be a quick and dirty Linux virtual machine (and an installation guide for people already using Linux, or those with a Raspberry Pi) that contains all the tools you need to archive sites on your own. 
 
 This is specifically designed to help JKid's life easier by saving him time. Look, he was archiving entire websites... by hand! That takes tons of dedication. Not that it was bad, because that's how he created the entire Yotsuba Society 4chan Thread Archives, but computers do things better and more quickly, so you can spend your time on greater tasks.
 
