@@ -27,7 +27,7 @@ What if an artifact had it's original timestamp stripped or overwritten?
 
 In the physical world, people can rely on astronomical events, especially comets or eclipses to make accurate dates of ancient recorded history.
 
-For Internet History, the news, catchphrases, and common experience of the physical world is, itself, our equivalent of solid anchors for dating. Since time always moves forward, if someone mentions the correct result of the 2014 World Cup, (e.g. Br7s1l) you can date the artifact close to or after the event. Eventually, with enough anchors, you can triangulate the date of an event within a good margin of error.
+For Internet History, the news, catchphrases, and common experience of the physical world is, itself, our equivalent of solid anchors for dating. Since time always moves forward, if someone mentions the correct result of the 2014 World Cup, (e.g. Br7s1l), or a hot topic on the news, you can date the artifact close to or after the event. Eventually, with enough anchors, you can triangulate the date of an event within a good margin of error.
 
 ## Human Memory
 
