@@ -1,6 +1,6 @@
 *Some people say that the Internet never forgets.* The things you do will be preserved forever in this vast sea of eyes that peer through the wires, and furiously record your achievements and missteps on stone.
 
-But that cannot be farther from the truth. **The Internet does forget.** And at a very alarming rate, matching the exponential advancement predicted by Moore's Law. Hard drives, the bread & butter of storage devices, are complicated machines, [a gyroscopic mechanical wonder of engineering](https://www.youtube.com/watch?v=3owqvmMf6No) that you can bet will topple within a few years of use.
+But that cannot be farther from the truth. **The Internet does forget.** And at a very alarming rate, matching the exponential advancement predicted by Moore's Law. Hard drives, the bread & butter of storage devices, are complicated machines that run at 7200RPM, [a gyroscopic mechanical wonder of engineering](https://www.youtube.com/watch?v=3owqvmMf6No) that you can bet will topple within a few years of use.
 
 Thus, backups are paramount to the preservation of history. There is no excuse, it takes minimal effort and resources. Archival media is getting cheaper, faster, and larger all the time, from DVDs to Blu-rays, or even 6.25TB LTO Tape drives. Tools already exist to slurp down websites, as shown by the valiant efforts of the Archive Team.
 
