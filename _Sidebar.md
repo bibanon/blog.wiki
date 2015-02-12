@@ -20,6 +20,7 @@ News about the latest acquisitions, projects, site shutdowns, and announcements.
 
 Introducing some code projects.
 
+* [[Digital Palimpsest]]
 * [[BASC Archiver]]
 * [[BASC py4chan]]
 * [[BASC Chandler]]
