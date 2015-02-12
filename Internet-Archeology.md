@@ -21,6 +21,8 @@ As such, doing archeology the right way is absolutely essential.
 
 ### Find Solid Sources
 
+Without evidence, a hypothesis is nothing more than a guess. To formulate theories, facts that are self-evident beyond a reasonable doubt must be used to support the idea.
+
 ### Look for subtle timestamps
 
 What if an artifact had it's original timestamp stripped or overwritten?
