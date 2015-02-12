@@ -11,6 +11,7 @@ Blog
 
 News about the latest acquisitions, projects, site shutdowns, and announcements.
 
+* [[4chan Fuuka Archiver Listing]]
 * [[Bibliotheca Anonoma Restructuring]]
 * [[Farewell to Moot]]
 
