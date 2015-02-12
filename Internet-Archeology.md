@@ -1,10 +1,14 @@
-Some people say that the Internet never forgets. What you do will be preserved forever in this vast 
+*Some people say that the Internet never forgets.* The things you do will be preserved forever in this vast sea of eyes that peer through the wires, and furiously record your achievements and missteps on stone.
 
-But that cannot be farther from the truth. The Internet does forget. And at a very alarming rate, matching the exponential advancement predicted by Moore's Law.
+But that cannot be farther from the truth. **The Internet does forget.** And at a very alarming rate, matching the exponential advancement predicted by Moore's Law. Hard drives, the bread & butter of storage devices, are complicated machines, a gyroscopic wonder of Rube Goldberg engineering that is guaranteed to crash within a few years.
+
+Thus, backups are paramount to the preservation of history. There is no excuse, it takes minimal effort and resources. Archival media is getting cheaper, faster, and larger all the time, from DVDs to Blu-rays, or even 6.25TB LTO Tape drives. Tools already exist to slurp down websites, as shown by the valiant efforts of the Archive Team.
+
+But what if we haven't made backups? Either because we couldn't, or because we didn't know?
 
 ## Internet Archeology
 
-When we have absolutely nothing else, there is only one thing we can rely on. Archeology. To sift through piles of tossed images, of meager Wayback Machine snapshots, that are the ruins of long-gone websites.
+When we have absolutely nothing else, when there is no solid archive, there is only one thing we can rely on. Archeology. To sift through surviving piles of tossed images, of meager Wayback Machine snapshots, or possibly even [[Digital Palimpsest]]s from device caches: Essentially, the ruins of long-gone websites. And then to weave some kind of narrative history off of it, something that can give us a look into the lives of our predecessors, and the lessons they can teach us.
 
 Archaeology is, quite literally, the science of making judgements off of ruins... off of trash. "They probably did this," "They probably did that". It brings us further to the truth; but there is a massive margin of error, not just with dates, but with conclusions as well. 
 
@@ -17,10 +21,14 @@ As such, doing archeology the right way is absolutely essential.
 
 ### Human Memory
 
-Most of the time, the people who were there, who witnessed an event... are actually still alive. So, some say we can leave history to the mind
+Most of the time, the people who were there, who witnessed an event... are actually still alive. 5-10 years is an entire new age on the Internet, but just a phase of life for modern man. 
 
-But even then, when you ask a person about an event years after the fact: human memory will be distorted. It's either biased by perspective, tinted by rose colored glasses, or  . The fact is, our brain "saves space" by reconstructing memories every time we think back to them, recording only the exposition, climax, and denouement, and then filling in the blanks each time. It's a crippling problem in witness testimonies and jury decisions, which may convict an innocent man, simply because their memories are tainted to stuff him in the narrative.
+And thus, a unique option for Internet Anthropologists is to ask the person himself (well, if you can still find them). They keep alive an "oral" history 
+
+But even then, when you ask a person about an event years after the fact: human memory will be distorted. It's either biased by perspective, tinted by rose colored glasses, or it's evolved into something else entirely. The fact is, our brain "saves space" by reconstructing memories every time we think back to them, recording only the exposition, climax, and denouement, and then filling in the blanks each time. 
+
+> Memory is a crippling problem in witness testimonies and jury decisions, which may convict an innocent man, simply because their memories are tainted to stuff him in the narrative.
 
 And most of all, even if a person may have the same name, the same resources, the same mementos: in a practical sense, *that person is no longer the same man he was years ago.* Ideas have changed in response to new information or experiences. Thought processes have either reformed, or fallen into disarray. Mementos, critical to jogging the memory of past experiences, may no longer be extant.
 
-As such, written records of events made long after the fact have to be analyzed with a grain of salt, and heavily sourced with solid, prerecorded facts. The mind is designed to weave a gripping story. But problems occur when the embellished narrative... becomes a reality for the storyteller.
+As such, records of events made long after the fact have to be analyzed with a grain of salt, and heavily sourced with solid, prerecorded facts. The mind is designed to weave a gripping story. But problems occur when the embellished narrative... becomes a reality for the storyteller.
