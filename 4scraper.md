@@ -6,4 +6,4 @@ While the torrent is now dead, comments there state that the data has probably b
 
 I will upload the 500MB SQL Database dump and the source code to the Internet Archive.
 
-> **Fun Fact:** _[Eksopl states that in Oct. 2008](http://archiveteam.org/index.php?title=Talk:4chan#Eksopl.27s_Story_of_Fuuka_and_Easymodo), Taro, the creator of 4scraper, also helped him start the Easymodo /a/ and /jp/ archive at <http://archive.doesntexist.org>._
+> **Fun Fact:** _[Eksopl states that in Oct. 2008](http://archiveteam.org/index.php?title=Talk:4chan#Eksopl.27s_Story_of_Fuuka_and_Easymodo), Taro, the creator of 4scraper, also helped him start what would become the Easymodo /a/ and /jp/ archive at <http://archive.doesntexist.org>._
