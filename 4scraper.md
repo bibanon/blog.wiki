@@ -4,6 +4,6 @@ I was informed about 4scraper, the predecessor to the current [4walled](http://4
 
 While the torrent is now dead, comments there state that the data has probably been imported by <http://nik.bot.nu>. I'm not sure about that though, so investigate where possible. And we probably should ask nik.not.nu about making a backup of their site.
 
-I will upload the 500MB SQL Database dump and the source code to the Internet Archive.
+I've uploaded the 500MB SQL Database dump and the source code [to the Internet Archive.](http://archive.org/4scrape)
 
 > **Fun Fact:** _[Eksopl states that in Oct. 2008](http://archiveteam.org/index.php?title=Talk:4chan#Eksopl.27s_Story_of_Fuuka_and_Easymodo), Taro, the creator of 4scraper, also helped him start what would become the Easymodo /a/ and /jp/ archive at <http://archive.doesntexist.org>._
