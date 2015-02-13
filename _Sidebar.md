@@ -11,6 +11,7 @@ Blog
 
 News about the latest acquisitions, projects, site shutdowns, and announcements.
 
+* [[4scraper]]
 * [[Internet Archeology]]
 * [[4chan Fuuka Archiver Listing]]
 * [[Bibliotheca Anonoma Restructuring]]
