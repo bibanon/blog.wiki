@@ -37,3 +37,5 @@ Upcoming major archival projects.
 ### Story of the Week
 
 Every week, one story from the Bibliotheca Anonoma is highlighted on the blog.
+
+* [Mankind's Worst Cartoon Pitches](http://www.fybertech.com/4thread/co_26568699/) - Think American cartoons are bad? Think again. When you see the shitty ideas that judges have to sift through, you will be thankful for Yin Yang Yo.
