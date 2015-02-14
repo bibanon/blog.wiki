@@ -1,6 +1,22 @@
-For over five years, the Bibliotheca Anonoma has been archiving internet folklife from various internet communities. But there's a lot of things that we could have done better. And the Github Gollum wiki has shown it's limitations over the years.
+For over five years, the Bibliotheca Anonoma has been archiving internet folklife from various internet communities. But there's a lot of things that we could have done better. The Github Gollum wiki has shown it's limitations over the years. And most of all, we haven't really interacted with the community as well as we should have. 
 
-And most of all, we haven't really interacted with the community as well as we should have. It's time for us to significantly restructure the organization, so that it will be able to work better.
+It's time for us to significantly restructure the organization.
+
+## The Situation
+
+The Bibliotheca Anonoma has been hosted on Github using the Git-based Gollum wiki engine. This was not an accident, or a temporary gig: We chose Github Gollum because it offered free hosting, built-in spam protection, and a Git-based Wiki for easy history seeking. It also supports both MediaWiki and Markdown syntax at the same time, which was critical for importing articles from the Insurgency and LURKMOAR Wikis (for some reason, there is no MediaWiki to Markdown converter!).
+
+Still, Gollum has it's limitations. For one, there is no extension system (at least it's not available on), so we can't do anything nice like MediaWiki templates. Also, it is extremely limited in the HTML tags it allows, so no YouTube embeds either.
+
+And the sidebar is growing way too long to fit all the things we need to showcase.
+
+## The Restructuring
+
+But don't worry, we won't be ditching the current wiki, it will stay the same. We're just going to build new infrastructure to complement or extend some of it's capabilities. Such as the following:
+
+* **Archived Stories** - Let's be honest, we need to The Compendium will store finalized content from the Bibliotheca Anonoma in a readable format and a categorized website database. This is only for very old, completed stories, ongoing tales will stay in the wiki for all to edit, as usual.
+* **Anonymous BBS** - In our experience, the best way for the community to jump right in and discuss is via an anonymous forum. We'll set up a the Node.js-based <http://atob.kthxb.ai> textboard on a Red Hat Openshift app engine.
+* **4chan Chronicle** and **2ch Chronicle** Wikibooks - These sprawling history records will be exported to Wikibooks (a Mediawiki Foundation side project to hold community-editable textbooks), to take advantage of the power of Mediawiki Templates.
 
 ## The Team
 
@@ -23,21 +39,11 @@ The Bibliotheca Anonoma has developed certain official task forces over it's lif
   * Products include the BASLQC Wiki, the PSP Wikibook, the Coreboot/Libreboot Laptop Wikibooks, and the Android Development Codex.
   * Spearheaded by Antonizoon and Amersel.
 
-We hope to add more teams as more users come by to help out in the future:
+We hope to add more teams as more users come by to help out in the future.
 
 * Bibliotheca Anonoma **Anthropology Commission** (BAAC) - A group of serious historians, applying modern historiography methods to internet history. JKid's research papers are a good model to follow: and publish in journals. Also works to reconstruct websites from the Internet Archive or Google Cache, in what can basically be known as 
 * Bibliotheca Anonoma **Internet Strategic Defense Initiative** (BAISDI) - Works with the Archive Team and Wikiteam to preserve existing websites or content that are important to the work of future internet historians (because some things just slip through the grasps of Internet Archive snapshots). 
   * The product here would be The Anthology, which makes backups of the websites linked in question, and possibly even a private Fuuka Archiver (which won't be affected by hosting costs or traffic issues. Though the product will be made public in Internet Archive dumps, or segments ordered as CDs/DVDs/Blu-ray).
-
-## The Situation
-
-The Bibliotheca Anonoma has been hosted on Github using the Git-based Gollum wiki engine. This was not an accident, or a temporary gig: We chose Github Gollum because it offered free hosting, built-in spam protection, and a Git-based Wiki for easy history seeking. It also supports both MediaWiki and Markdown syntax at the same time, which was critical for importing articles from the Insurgency and LURKMOAR Wikis (for some reason, there is no MediaWiki to Markdown converter!).
-
-Still, Gollum has it's limitations. For one, there is no extension system (at least it's not available on), so we can't do anything nice like templates. Also, it is extremely limited in the HTML tags it allows.
-
-And the sidebar is growing way too long to fit all the things we need to showcase.
-
-But don't worry, we won't be ditching the current wiki or deleting it or anything, it will stay the same. We will just begin to build new infrastructure to complement or extend some of it's capabilities. Such as the following:
 
 ## The BBS Textboard
 
