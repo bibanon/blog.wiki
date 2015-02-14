@@ -1,4 +1,6 @@
-For over five years, the Bibliotheca Anonoma has been archiving internet folklife from various internet communities. But there's a lot of things that we could have done better. The Github Gollum wiki has shown it's limitations over the years. And most of all, we haven't really interacted with the community as well as we should have. 
+For over five years, the **Bibliotheca Anonoma** has been archiving internet folklife from various internet communities. But there's a lot of things that we could have done better. The Github Gollum wiki has shown it's limitations over the years. We haven't organized our projects well enough, or made decent tutorials to give people the skills to help out. 
+
+And most of all, we haven't really interacted with the community as well as we should have. 
 
 It's time for us to significantly restructure the organization.
 
@@ -14,9 +16,13 @@ And the sidebar is growing way too long to fit all the things we need to showcas
 
 But don't worry, we won't be ditching the current wiki, it will stay the same. We're just going to build new infrastructure to complement or extend some of it's capabilities. Such as the following:
 
-* **Archived Stories** - Let's be honest, we need to The Compendium will store finalized content from the Bibliotheca Anonoma in a readable format and a categorized website database. This is only for very old, completed stories, ongoing tales will stay in the wiki for all to edit, as usual.
+* **This Blog** - The blog will be our primary announcement system for the latest events, projects, and acquisitions of the organization. Since it is essentially a news reporting system, it will probably become an important record of the things we did, and the things we saw on the internet in itself. 
+* **Archived Stories** - The Compendium will store finalized content from the Bibliotheca Anonoma in a readable format and a categorized website database. This is only for very old, completed stories, ongoing tales will stay in the wiki for all to edit, as usual.
 * **Anonymous BBS** - In our experience, the best way for the community to jump right in and discuss is via an anonymous forum. We'll set up a the Node.js-based <http://atob.kthxb.ai> textboard on a Red Hat Openshift app engine.
 * **4chan Chronicle** and **2ch Chronicle** Wikibooks - These sprawling history records will be exported to Wikibooks (a Mediawiki Foundation side project to hold community-editable textbooks), to take advantage of the power of Mediawiki Templates.
+* **The YouTube Account** - The Bibliotheca Anonoma has it's YouTube account, where our videos are uploaded. Users can also look through the playlists and even the subscriptions to check out what's interesting. 
+* **Archivist Training** - Unlike most forms of anthropology, you don't need to visit faraway places or spend awful amounts of money to archive Internet History. Your computer is everything you need. 
+  * Though you also need one more thing. *You need training*, on how to get your computer to slurp down sites, how to process them, and where to upload them. We'll be putting together guides about how *even you* can master our trade.
 
 ## The Team
 
