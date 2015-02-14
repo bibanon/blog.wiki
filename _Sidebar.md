@@ -11,6 +11,7 @@ Blog
 
 News about the latest acquisitions, projects, site shutdowns, and announcements.
 
+* [[BA Internet Archive Backups]]
 * [[s4s Genesis Story]]
 * [[4scraper]]
 * [[Internet Archeology]]
