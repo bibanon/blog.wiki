@@ -11,3 +11,22 @@ The most valuable web caches come from browsers that you haven't used in a while
 ## Mobile Apps
 
 The smartphone age adds a new vector of information: mobile apps. Especially 4chan apps, which leave behind some cached threads and thumbnails that can last for quite a while.
+
+### Android Webkit Browsers
+
+The Android Webkit browser (at least the ones after ICS) have the ability to check threads via `about:cache`.
+
+### Android Chrome Browser
+
+With the Android Chrome Browser, you can just go to `chrome://cache`, tap the menu button, and use **Find** to look for the right URL. 
+
+The real problem though, is how to extract and view such cache files. For some reason, it shows you the binary file in pure hexadecimal rather than a preview. However, it does this to preserve all media on the webpage in one nice file, HTML and images and all. You need to send this cache file to a computer for further processing.
+
+There are two methods to grab the cache file:
+
+* Select the entire page, copy it, and **send it via Gmail to yourself.** Unfortunately, the Android clipboard has a text limit, so this might not be practical for large pages.
+* Use Chrome's [Remote Debugging Feature](https://developer.chrome.com/devtools/docs/remote-debugging) to grab the webpage. You'll need to enable USB Debugging on your phone for Chrome to recognize it. Once you have it set up, you will be able to interact with the tabs on your phone.
+  1. Using your phone, go to `chrome://cache`, then open the cached page to recover.
+  2. Next, via your computer, click **Inspect** on that cached page tab. A small window will pop up, click the **Sources** tab. Now right-click the cache file, and click "Save As".
+
+After you obtain the cache file you want, you can just upload it to [this Javascript app](http://www.sensefulsolutions.com/2012/01/viewing-chrome-cache-easy-way.html) and it will convert a Chrome cache file into a readable HTML file. (it doesn't upload to a server, your browser does all the work). Just unzip the .gz file using 7zip, and be amazed.
