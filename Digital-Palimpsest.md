@@ -1,12 +1,24 @@
-One of the greatest artifacts of Ancient Greek literature is the Archimedes Palimpsest. It seems to be a typical prayer book from Medieval times, bound up in parchment. But in faint text, underneath the illuminated icons and poetic text: lies the only extant Greek copy of the lost books of Archimedes.
+One of the greatest artifacts of Ancient Greek literature is the [Archimedes Palimpsest.](http://www.archimedespalimpsest.org/) It seems to be a typical prayer book from Medieval times, bound up in parchment. But in faint text, underneath the illuminated icons and poetic text: lies the only extant Greek copy of the lost books of Archimedes.
 
-Perhaps there is a parallel for modern digital and online history. There's something within the complicated system of a computer that holds records that are meant . If we could recover that data... we might be able to make incredible discoveries, and resurrect snapshots of sites that may no longer be extant. 
+Perhaps there is a parallel for modern digital and online history. There's something within the complicated system of a computer that holds records that are meant to be forgotten. If we could recover that data... we might be able to make incredible discoveries, and resurrect snapshots of sites that may no longer be extant. 
 
 ## Web Caches
 
 The most obvious digital palimpsest is the Web Caches on your computer. These large stores of random images and HTML are a complete log of all the websites you've seen.
 
 The most valuable web caches come from browsers that you haven't used in a while. Or that you used to use a lot, but have now put in storage.
+
+### Chrome 
+
+1. Go to `chrome://cache` in your browser. Wait for it to load, it can take a while.
+2. Use Ctrl-F to find the website you want to recover. Click on it to open a new tab.
+3. Enter the cached tab (with all the hexadecimal data), right-click on it and choose **Save as**.
+
+After you obtain the cache file you want, you can just upload it to [this Javascript app](http://www.sensefulsolutions.com/2012/01/viewing-chrome-cache-easy-way.html) and it will convert a Chrome cache file into a readable HTML file. (it doesn't upload to a server, your browser does all the work). Just unzip the .gz file using 7zip, and be amazed.
+
+### Firefox
+
+`about:cache`
 
 ## Mobile Apps
 
