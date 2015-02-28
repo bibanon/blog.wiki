@@ -5,7 +5,7 @@
 Blog
 -----
 
-* [[Sidebar]]
+* [[About Us]]
 
 ### News
 
