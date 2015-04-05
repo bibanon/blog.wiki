@@ -1,6 +1,6 @@
-The first April Fools that 4chan had that didn't include moot. The mods still made a small prank, but it didn't live up to things like the communist /pol/ of the past.
+The first April Fools joke on 4chan without the presence of Moot. The mods put together an interactive Clippy-style pal, named **Sticky** to bother you as you shitposted on 4chan. It pales in comparison to Communist /pol/ of the past, but eh, it's not bad.
 
-Sticky: http://i.imgur.com/ck490Td.png 
+![Sticky](http://i.imgur.com/ck490Td.png)
 
 Appears for any post: http://i.imgur.com/QbEgVRv.png 
 
